@@ -1,5 +1,10 @@
 # Pelias New York City
 
+This ia s CRCD-managed repository containing the production Kubernetes manifests for deploying and
+managing Pelias on behalf of the OAli team.
+
+## Project Overview
+
 Pelias is an open-source geocoder built on Elasticsearch. It turns addresses and place names into coordinates, and
 answers search queries against data built from OpenStreetMap, OpenAddresses, Who's On First, TIGER, and MTA subway
 stops. The manifests here are a translation of the original
